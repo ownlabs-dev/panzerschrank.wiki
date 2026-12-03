@@ -22,4 +22,4 @@
 
 ## Reporting a vulnerability
 
-Privately, through [Security → Report a vulnerability](https://github.com/danielgtmn/panzerschrank/security/advisories/new). See [SECURITY.md](https://github.com/danielgtmn/panzerschrank/blob/main/SECURITY.md).
+Privately, through [Security → Report a vulnerability](https://github.com/ownlabs-dev/panzerschrank/security/advisories/new). See [SECURITY.md](https://github.com/ownlabs-dev/panzerschrank/blob/main/SECURITY.md).

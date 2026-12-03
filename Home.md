@@ -17,4 +17,4 @@ It is used by gpanel and planned for sesam's two-factor sign-in.
 - [[Security|Security]]: what it protects and what is up to you
 - [[Development|Development]]: build, test, release
 
-API reference with examples: [pkg.go.dev](https://pkg.go.dev/github.com/danielgtmn/panzerschrank). The source is at <https://github.com/danielgtmn/panzerschrank>.
+API reference with examples: [pkg.go.dev](https://pkg.go.dev/github.com/ownlabs-dev/panzerschrank). The source is at <https://github.com/ownlabs-dev/panzerschrank>.
